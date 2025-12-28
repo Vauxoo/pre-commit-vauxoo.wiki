@@ -1,9 +1,9 @@
 * [ADD] unused-logger: Enable unused-logger check with autofix
-  - Se activa el hook para detectar y corregir automáticamente variables _logger no usadas.  ￼
+  - Enables the hook to detect and automatically fix unused _logger variables.  ￼
 * [ADD] xml-template-prettier-incompatible, xml-id-position-first
-  - Añade checks específicos relacionados con XML: incompatibilidades con Prettier
-* [ADD] xml-id-position-first: Asegurarse de que el id sea el primer atributo
+  - Adds specific XML checks related to Prettier incompatibilities
+* [ADD] xml-id-position-first: Ensure the id is the first attribute
 * [FIX] pre-commit-config-autofix: Fix prettier to autofix xml
-  - Corrección en reglas para que Prettier pueda autoreparar archivos XML correctamente.  ￼
+  - Fixes rules so Prettier can properly autofix XML files.  ￼
 * [ADD] xml-field-bool-without-eval, xml-field-number-without-eval
-  - Checks que detectan campos booleanos o numéricos en XML sin atributo eval
+  - Checks that detect boolean or numeric XML fields without the eval attribute
