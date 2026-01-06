@@ -93,6 +93,10 @@ Detecta estructuras XML incompatibles con Prettier (no autofixable).
 
 > ⚠️ Este check **solo reporta**, no modifica el archivo.
 
+Este check detecta casos en los que el autofix podría agregar textos adicionales inesperados
+
+Aquí es probable que no estén considerados todos los casos, pero se puede ir detectando nuevos casos en la marcha para considerarlos.
+
 ---
 
 ## 🛠 Mejoras en Autofix
