@@ -1,6 +1,6 @@
 # Release Notes – pre-commit-vauxoo 8.2.21
 
-Este release se centra principalmente en **nuevos checks**, **mejoras de autofix** y **alineación con OCA/odoo-pre-commit-hooks**, de donde proviene la mayoría de los cambios.
+Este release se centra principalmente en **nuevos checks**, **mejoras de autofix**
 
 ---
 
