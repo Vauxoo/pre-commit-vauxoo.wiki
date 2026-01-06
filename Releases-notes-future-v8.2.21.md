@@ -177,11 +177,42 @@ A partir de este release, el formato XML queda **homogeneizado**.
 
 ---
 
-## 📦 Otros checks relevantes
+### `xml-header-missing`
 
-| Check | Acción |
-|------|-------|
-| `xml-header-missing` | Exige header XML válido |
-| `prefer-readme-rst` | Recomienda README.rst |
+Agrega el encabezado XML estándar cuando falta o lo modifica considerando mayúsculas y espacios usados.
+
+**Antes**
+```xml
+<odoo>
+    <record id="partner_demo" model="res.partner">
+        <field name="name">Demo</field>
+    </record>
+</odoo>
+```
+
+**Después (autofix)**
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="partner_demo" model="res.partner">
+        <field name="name">Demo</field>
+    </record>
+</odoo>
+```
 
 ---
+
+### `prefer-readme-rst`
+Fomenta el uso de `README.rst` en lugar de `README.md` en módulos Odoo.
+
+**Antes**
+```
+my_module/
+├── README.md
+```
+
+**Después (autofix / sugerido)**
+```
+my_module/
+├── README.rst
+```
