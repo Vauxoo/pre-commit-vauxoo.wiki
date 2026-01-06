@@ -104,6 +104,11 @@ Aquí es probable que no estén considerados todos los casos, pero se puede ir d
 
 A partir de este release, el formato XML queda **homogeneizado**.
 
+Disclaimer: Esto puede agregar espacios adicionales que afecta el resultado en las vistas,
+pero ya está considerado en el check `xml-template-prettier-incompatible` (no tiene autofix)
+
+Y podemos ir metiendo nuevos casos conforme salgan.
+
 ### 🔴 Antes (mal indentado)
 
 ```xml
