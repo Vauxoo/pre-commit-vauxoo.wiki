@@ -51,7 +51,6 @@ def foo():
 
 **Después**
 ```python
-import logging
 
 def foo():
     return 1
