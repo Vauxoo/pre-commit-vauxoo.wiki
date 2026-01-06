@@ -97,14 +97,6 @@ Este check detecta casos en los que el autofix podría agregar textos adicionale
 
 Aquí es probable que no estén considerados todos los casos, pero se puede ir detectando nuevos casos en la marcha para considerarlos.
 
----
-
-## 🛠 Mejoras en Autofix
-
-- Mejor compatibilidad de **Prettier con XML de Odoo**
-- Uso correcto del `.prettierrc` del proyecto
-- Mejor manejo de QWeb y XML anidado
-- Reducción de ejecuciones duplicadas de hooks
 
 ---
 
@@ -156,15 +148,6 @@ A partir de este release, el formato XML queda **homogeneizado**.
 </odoo>
 ```
 
-### 📐 Reglas aplicadas
-
-| Regla | Valor |
-|------|------|
-| Indentación | 4 espacios |
-| Tabs | ❌ No permitidos |
-| Self-closing tags | `<field />` |
-| Orden de atributos | `id` primero |
-| Compatibilidad QWeb | ✔ |
 
 ---
 
@@ -194,36 +177,11 @@ A partir de este release, el formato XML queda **homogeneizado**.
 
 ---
 
-## 📦 Otros checks heredados de OCA relevantes
+## 📦 Otros checks relevantes
 
 | Check | Acción |
 |------|-------|
-| `xml-duplicate-record-id` | Detecta IDs duplicados |
-| `xml-deprecated-openerp-node` | Reemplaza `<openerp>` por `<odoo>` |
 | `xml-header-missing` | Exige header XML válido |
 | `prefer-readme-rst` | Recomienda README.rst |
 
 ---
-
-## ⚠️ Nota importante
-
-Este release fue marcado como **yanked** debido a que algunos autofixes pueden ser **demasiado agresivos** en proyectos legacy.
-
-👉 Se recomienda:
-- Probar en ramas locales
-- Ejecutar primero con `--all-files`
-- Revisar diffs antes de hacer commit
-
----
-
-## ✅ Resumen ejecutivo
-
-- Nuevos checks con autofix (Python + XML)
-- Indentación XML estandarizada
-- Mejor integración con OCA
-- Base sólida para futuros autofixes
-
----
-
-📎 *Este documento es apto para GitHub Wiki*
-
