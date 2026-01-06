@@ -216,3 +216,46 @@ my_module/
 my_module/
 ├── README.rst
 ```
+
+---
+
+### `prefer-env-translation`
+Evita el uso directo de `_()` y fuerza el uso del entorno de Odoo para traducciones.
+
+**Antes**
+```python
+_("Customer")
+```
+
+**Después (autofix)**
+```python
+self.env._("Customer")
+```
+
+> ⚠️ Aplica principalmente a módulos **Odoo ≥ 18.0** y contextos donde `self.env` está disponible.
+
+
+---
+
+### `manifest-superfluous-key`
+Elimina claves redundantes del `__manifest__.py` que ya tienen valores por defecto en Odoo.
+
+**Antes**
+```python
+{
+    "name": "My Module",
+    "installable": True,
+    "application": False,
+    "auto_install": False,
+    "data": [],
+}
+```
+
+**Después (autofix)**
+```python
+{
+    "name": "My Module",
+}
+```
+
+> ✔ Reduce ruido y mantiene manifests mínimos y limpios.
