@@ -1,4 +1,4 @@
-# Release Notes – pre-commit-vauxoo 8.2.21
+# Release Notes – pre-commit-vauxoo 8.2.22
 
 Este release se centra principalmente en **nuevos checks**, **mejoras de autofix**
 
@@ -264,3 +264,20 @@ Elimina claves redundantes del `__manifest__.py` que ya tienen valores por defec
 ```
 
 > ✔ Reduce ruido y mantiene manifests mínimos y limpios.
+
+## Ignorar los autofixes agresivos de este release
+
+Nótese que se agregó una nueva variable de entorno que permite desactivar estos nuevos autofixes sin dejar de lado los anteriores que ya estaban activados
+
+En el --help o en el README de pre-commit-vauxoo explica esta modalidad:
+ - https://github.com/Vauxoo/pre-commit-vauxoo/blob/main/README.rst#usage
+
+TL;DR;
+
+En el archivo `variables.sh` de la raíz del project agrega esta variable de entorno:
+
+```bash
+export LINT_COMPATIBILITY_MATRIX=10.10.10.10.10.10.10
+```
+
+Esto será para proyectos que no se les da más mantenimiento, o no tienen horas aprobadas con el cliente.
