@@ -1,4 +1,4 @@
-# Release Notes – pre-commit-vauxoo 8.2.22
+# Release Notes – pre-commit-vauxoo 8.2.23
 
 Este release se centra principalmente en **nuevos checks**, **mejoras de autofix**
 
