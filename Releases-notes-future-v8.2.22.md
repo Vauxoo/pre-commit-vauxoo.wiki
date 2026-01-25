@@ -285,5 +285,5 @@ Esto será para proyectos que no se les da más mantenimiento, o no tienen horas
 O si quieres activar en tu proyecto los nuevos autofixes aggressive:
 
 ```bash
-export LINT_COMPATIBILITY_VERSION=10.10.10.10.10.10.10
+export LINT_COMPATIBILITY_VERSION=20.20.20.20.20.20.20
 ```
