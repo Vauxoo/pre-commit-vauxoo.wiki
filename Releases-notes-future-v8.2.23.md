@@ -291,3 +291,36 @@ export LINT_COMPATIBILITY_VERSION=20.20.20.20.20.20.20
 Cabe señalar que debido a que son muchos cambios lo que se harán en tu repositorio, es probable que tengas que correr el comando
 `pre-commit-vauxoo`
 3 veces la primera vez, para que haga los cambios de los cambios.
+
+
+También recuerden hacer un commit por módulo, pueden apoyarse de este mini script:
+
+```bash
+#!/bin/bash
+
+set -e
+
+# Asegura que estamos dentro de un repositorio git
+git rev-parse --is-inside-work-tree >/dev/null 2>&1 || {
+  echo "❌ No estás dentro de un repositorio Git"
+  exit 1
+}
+
+# Recorre solo carpetas de primer nivel
+for dir in */ ; do
+  # Quita la barra final
+  folder="${dir%/}"
+
+  # Verifica si hay cambios dentro de la carpeta
+  if git status --porcelain -- "$folder" | grep -q .; then
+    echo "📦 Commit para carpeta: $folder"
+
+    git add "$folder"
+    git commit -m "[REF] $folder: New autofixes"
+  else
+    echo "⏭️  Sin cambios en: $folder"
+  fi
+done
+
+echo "✅ Proceso terminado"
+```
