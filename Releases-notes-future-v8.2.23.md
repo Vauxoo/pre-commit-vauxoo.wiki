@@ -287,3 +287,7 @@ O si quieres activar en tu proyecto los nuevos autofixes aggressive:
 ```bash
 export LINT_COMPATIBILITY_VERSION=20.20.20.20.20.20.20
 ```
+
+Cabe señalar que debido a que son muchos cambios lo que se harán en tu repositorio, es probable que tengas que correr el comando
+`pre-commit-vauxoo`
+3 veces la primera vez, para que haga los cambios de los cambios.
