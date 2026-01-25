@@ -274,10 +274,16 @@ En el --help o en el README de pre-commit-vauxoo explica esta modalidad:
 
 TL;DR;
 
-En el archivo `variables.sh` de la raíz del project agrega esta variable de entorno:
+En el archivo `variables.sh` de la raíz del project agrega esta variable de entorno si quieres tener la compatibilidad legacy:
 
 ```bash
-export LINT_COMPATIBILITY_MATRIX=10.10.10.10.10.10.10
+export LINT_COMPATIBILITY_VERSION=10.10.10.10.10.10.10
 ```
 
 Esto será para proyectos que no se les da más mantenimiento, o no tienen horas aprobadas con el cliente.
+
+O si quieres activar en tu proyecto los nuevos autofixes aggressive:
+
+```bash
+export LINT_COMPATIBILITY_VERSION=10.10.10.10.10.10.10
+```
