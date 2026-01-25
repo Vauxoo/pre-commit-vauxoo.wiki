@@ -7,7 +7,7 @@ Este release se centra principalmente en **nuevos checks**, **mejoras de autofix
 ## 📌 Contexto del proyecto
 
 - Repositorio principal: https://github.com/vauxoo/pre-commit-vauxoo
-- Paquete PyPI: https://pypi.org/project/pre-commit-vauxoo/8.2.21
+- Paquete PyPI: https://pypi.org/project/pre-commit-vauxoo/8.2.23
 - Fuente mayoritaria de cambios: https://github.com/OCA/odoo-pre-commit-hooks
 
 ---
